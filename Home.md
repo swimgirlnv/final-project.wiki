@@ -8,6 +8,4 @@ Check out our progress here:
 
 𓆝 Week 2 - Interactivity, Advanced Animations, Environment Building 
 
-𓆟 Week 3 - Continuation of week 2
-
-𓆝 Week 4 - Polishing and extras
+𓆟 Week 3 - Polishing and extras
