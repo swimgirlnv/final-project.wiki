@@ -88,7 +88,7 @@ What we learned
 - Having a single place where “shared state” is assembled per frame (main.js) made adding new layers much less painful.
 - Small touches (bubble puffs, highlights, shell stripes) do a ton of work in making the scene feel charming.
 
-If I had more time
+If we had more time
 - Add a small UI seed browser so you can bookmark favorite tank layouts and reload them.
 - More sophisticated behavior for critters (e.g. hermit crab investigating the chest).
 - Extra species: tiny schooling fish, shrimp, or a shy eel hiding in driftwood.
