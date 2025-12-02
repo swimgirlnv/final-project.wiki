@@ -7,9 +7,9 @@
 - Fish is shaded and sliders to adjust the body are improved.
 
 Accomplished some of the goals from last week:
-✔️ Add noise function to map where plants appear in the tank.
-✖️ Ensure plants don't drift outside of the tank "wall"
-✖️ Ensure elements in tank don't intersect with each other (realism!)
-✔️ Add fish house element and update simple sand floor to be a sand -> gravel slider.
+- ✔️ Add noise function to map where plants appear in the tank.
+- ✖️ Ensure plants don't drift outside of the tank "wall"
+- ✖️ Ensure elements in tank don't intersect with each other (realism!)
+- ✔️ Add fish house element and update simple sand floor to be a sand -> gravel slider.
 
 Becca is not sure how to really do the intersection code, but provided a hacky way to ensure plants don't drift outside the glass by moving their spawn locations!
