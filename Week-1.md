@@ -5,11 +5,16 @@ Grass, Egeria Densa, Barclaya Longfolia, driftwood, and simple sand floor create
 
 <img width="500" height="300" alt="PNG image" src="https://github.com/user-attachments/assets/693ccf9b-692b-458b-9835-293d1082a92a" />
 
+create_ring(), fill_ring_pole() (& fill_ring_fan()), extrude_ring(), CatmullRom Splines (SplineVec3), and create_ring_spline() implemented. Final result is function that takes in spline for scale and position, outputs manifold mesh of extruded rings, with poles used to fill ends.
+
+<img width="500" alt="create_ring_spline-wireframe" src="https://github.com/user-attachments/assets/a96877d4-e751-4c19-9a45-560d54159cdf" />
+
 ### Next steps for Week 2:
 - Add noise function to map where plants appear in the tank.
 - Ensure plants don't drift outside of the tank "wall"
 - Ensure elements in tank don't intersect with each other (realism!)
 - Add fish house element and update simple sand floor to be a sand -> gravel slider.
+- Continue developing tools to create fish geometry
 
 # Milestone 1: Implementation part 1 (due 11/12)
 
@@ -40,3 +45,14 @@ Grass, Egeria Densa, Barclaya Longfolia, driftwood, and simple sand floor create
 > - Designing APIs for each layer so it can share state (tank bounds, floor offset, collision info) without everything becoming spaghetti.
 
 ## Gavin's Reflection
+
+> So far, I have:
+> - developed basic tools needed to procedurally model fish
+> - created a catalog of drawings of fish body parts/anatomy
+
+> What’s giving me trouble?
+> - Fish geometry will be much more time consuming than originally planned
+
+> How should I Change my approach?
+> - Simplify/downgrade planned variety
+> - Accept that I will begin to fall behind before I can start making up time
