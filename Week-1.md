@@ -55,4 +55,4 @@ create_ring(), fill_ring_pole() (& fill_ring_fan()), extrude_ring(), CatmullRom 
 
 > How should I Change my approach?
 > - Simplify/downgrade planned variety
-> - Accept that I will begin to fall behind before I can start making up time
+> - Accept that my progress may not be as visible until later on in the project
