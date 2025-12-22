@@ -52,6 +52,3 @@ Becca is not sure how to really do the intersection code, but provided a hacky w
 
 > What I had to cut (and why)
 > - Fin types - designing the shapes and modifying existing tools to get proper geometry would be too time consuming, and less interesting than adding animations
-
-> Final Goals
-> - Use a boid system to animate position and add feeding mechanic. Polish existing fish controls/design instead of adding more.
